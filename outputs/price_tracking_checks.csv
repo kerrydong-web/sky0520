@@ -1,0 +1,4 @@
+Relationship,Correlation
+Signal vs same-day Close,0.9319130573888614
+Signal one-day autocorrelation,0.9087792748018264
+Signal vs next-day return,0.019940171907609612

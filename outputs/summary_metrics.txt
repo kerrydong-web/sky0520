@@ -1,0 +1,41 @@
+Data Cleaning Exercise: 4sight Signal Analysis
+
+Post-cleaning validation
+row_count: 1038
+column_count: 7
+duplicate_date_count: 0
+is_sorted_by_date: True
+remaining_ohlc_violation_count: 0
+missing_signal_count: 11
+missing_close_count: 15
+missing_adj_close_count: 16
+
+Correlation between Signal and future Close returns
+1 trading day: n=1015, average return=0.0401%, Pearson=0.0199, Spearman=0.0258, R-squared=0.04%
+5 trading days: n=1007, average return=0.1971%, Pearson=0.0462, Spearman=0.0582, R-squared=0.21%
+20 trading days: n=988, average return=0.7777%, Pearson=-0.0942, Spearman=-0.0866, R-squared=0.89%
+
+Sensitivity check using Adj Close returns
+1 trading day: Pearson=0.0196, Spearman=0.0256
+5 trading days: Pearson=0.0463, Spearman=0.0576
+20 trading days: Pearson=-0.0964, Spearman=-0.0889
+
+Directional accuracy
+ETF positive next-day return frequency: 54.68%
+Signal median-threshold directional accuracy: 51.92%
+
+Strategy performance
+Buy-and-hold ETF benchmark: observations=1015, average daily return=0.0401%, annualized return=10.11%, annualized Sharpe=0.6196, win rate=54.68%
+Median signal long-short rule: observations=1015, average daily return=0.0244%, annualized return=6.14%, annualized Sharpe=0.3759, win rate=51.72%
+Top-vs-bottom signal quintile long-short: observations=406, average daily return=0.0210%, annualized return=5.29%, annualized Sharpe=0.3268, win rate=51.97%
+
+Price tracking checks
+Signal vs same-day Close: 0.9319
+Signal one-day autocorrelation: 0.9088
+Signal vs next-day return: 0.0199
+
+Out-of-sample price-level forecast test
+Signal-only model: RMSE=6.3730, MAE=4.7326, R-squared=0.0846
+Current close only model: RMSE=1.7450, MAE=1.3048, R-squared=0.9314
+Current close + signal model: RMSE=1.7272, MAE=1.2792, R-squared=0.9328
+Naive model: tomorrow's close = today's close: RMSE=1.7463, MAE=1.3078, R-squared=NA

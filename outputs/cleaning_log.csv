@@ -1,0 +1,51 @@
+Excel Row,Date,Field,Original Value,Corrected Value,Issue,Action
+409,2017-07-04,Entire row,Existing row,Deleted,Invalid non-trading date for a US-listed ETF,Delete entire row
+631,2018-05-19,Entire row,Existing row,Deleted,Invalid non-trading date for a US-listed ETF,Delete entire row
+632,2018-05-20,Entire row,Existing row,Deleted,Invalid non-trading date for a US-listed ETF,Delete entire row
+657,2018-06-23,Entire row,Existing row,Deleted,Invalid non-trading date for a US-listed ETF,Delete entire row
+658,2018-06-24,Entire row,Existing row,Deleted,Invalid non-trading date for a US-listed ETF,Delete entire row
+New row,2018-11-12,Entire row,Missing,Added with NA values,Missing valid trading date,"Insert row and set Signal, Open, High, Low, Close, and Adj Close to NA"
+New row,2018-11-13,Entire row,Missing,Added with NA values,Missing valid trading date,"Insert row and set Signal, Open, High, Low, Close, and Adj Close to NA"
+New row,2018-11-14,Entire row,Missing,Added with NA values,Missing valid trading date,"Insert row and set Signal, Open, High, Low, Close, and Adj Close to NA"
+New row,2018-11-15,Entire row,Missing,Added with NA values,Missing valid trading date,"Insert row and set Signal, Open, High, Low, Close, and Adj Close to NA"
+New row,2018-11-16,Entire row,Missing,Added with NA values,Missing valid trading date,"Insert row and set Signal, Open, High, Low, Close, and Adj Close to NA"
+433,2017-08-07,High,140.35,140.440002,High is lower than both Open and Close,"Set High to max(Open, Close)"
+457,2017-09-11,Close,139.110001,,Close is below Low and appears to be part of a repeated stale close block,Set Close to NA
+457,2017-09-11,Adj Close,133.321198,,Adj Close is repeated together with the stale Close value,Set Adj Close to NA
+458,2017-09-12,Close,139.110001,,Close is below Low and appears to be part of a repeated stale close block,Set Close to NA
+458,2017-09-12,Adj Close,133.321198,,Adj Close is repeated together with the stale Close value,Set Adj Close to NA
+459,2017-09-13,Close,139.110001,,Close is below Low and appears to be part of a repeated stale close block,Set Close to NA
+459,2017-09-13,Adj Close,133.321198,,Adj Close is repeated together with the stale Close value,Set Adj Close to NA
+460,2017-09-14,Close,139.110001,,Close is below Low and appears to be part of a repeated stale close block,Set Close to NA
+460,2017-09-14,Adj Close,133.321198,,Adj Close is repeated together with the stale Close value,Set Adj Close to NA
+461,2017-09-15,Close,139.110001,,Close is below Low and appears to be part of a repeated stale close block,Set Close to NA
+461,2017-09-15,Adj Close,133.321198,,Adj Close is repeated together with the stale Close value,Set Adj Close to NA
+462,2017-09-18,Close,139.110001,,Close is below Low and appears to be part of a repeated stale close block,Set Close to NA
+462,2017-09-18,Adj Close,133.321198,,Adj Close is repeated together with the stale Close value,Set Adj Close to NA
+463,2017-09-19,Close,139.110001,,Close is below Low and appears to be part of a repeated stale close block,Set Close to NA
+463,2017-09-19,Adj Close,133.321198,,Adj Close is repeated together with the stale Close value,Set Adj Close to NA
+464,2017-09-20,Close,139.110001,,Close is below Low and appears to be part of a repeated stale close block,Set Close to NA
+464,2017-09-20,Adj Close,133.321198,,Adj Close is repeated together with the stale Close value,Set Adj Close to NA
+465,2017-09-21,Close,139.110001,,Close is below Low and appears to be part of a repeated stale close block,Set Close to NA
+465,2017-09-21,Adj Close,133.321198,,Adj Close is repeated together with the stale Close value,Set Adj Close to NA
+466,2017-09-22,Close,139.110001,,Close is below Low and appears to be part of a repeated stale close block,Set Close to NA
+466,2017-09-22,Adj Close,133.321198,,Adj Close is repeated together with the stale Close value,Set Adj Close to NA
+579,2018-03-07,Low,157.220001,154.220001,"Low is higher than Open, High, and Close",Correct apparent digit error
+587,2018-03-19,Close,196.279999,156.279999,Close is far above High,Correct apparent leading digit error
+673,2018-07-16,Low,169.960007,166.770004,Low is higher than High and Close,Set Low to Close
+741,2018-10-19,Low,154.740005,153.360001,Low is higher than Close,Set Low to Close
+768,2018-12-06,High,147.099997,147.199997,High is lower than Close,Set High to Close
+894,2019-06-10,Low,152.449997,151.449997,Low is higher than Open and Close,Set Low to Open
+968,2019-09-24,Low,152.839996,152.429993,Low is higher than Close,Set Low to Close
+985,2019-10-17,High,153.309995,153.339996,High is lower than Close,Set High to Close
+264,2016-12-05,Adj Close,166.175079,126.175079,Adj Close is too high relative to Close,Correct apparent leading digit error
+340,2017-03-27,Adj Close,158.577637,128.577637,Adj Close is too high relative to Close,Correct apparent leading digit error
+707,2018-08-31,Adj Close,168.84227,,Adj Close over Close ratio is inconsistent,Set Adj Close to NA
+734,2018-10-10,Adj Close,-152.277847,152.277847,Adj Close is negative,Correct sign error
+1034,2019-12-27,Signal,0.0,,Tail-end Signal value is zero while surrounding values are in the low 20s,Set Signal to NA
+1035,2019-12-30,Signal,0.0,,Tail-end Signal value is zero while surrounding values are in the low 20s,Set Signal to NA
+1036,2019-12-31,Signal,0.0,,Tail-end Signal value is zero while surrounding values are in the low 20s,Set Signal to NA
+1037,2020-01-02,Signal,0.0,,Tail-end Signal value is zero while surrounding values are in the low 20s,Set Signal to NA
+1038,2020-01-03,Signal,0.0,,Tail-end Signal value is zero while surrounding values are in the low 20s,Set Signal to NA
+1039,2020-01-06,Signal,0.0,,Tail-end Signal value is zero while surrounding values are in the low 20s,Set Signal to NA
+502,2017-11-13,Signal,35.434147008000004,Retained,Extreme isolated signal spike,Flag for vendor validation
